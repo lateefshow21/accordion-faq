@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Accordion FAQ</title>
+  <style>
+    body { background: #dfe4ea; height: 100vh; display: flex; justify-content: center; align-items: center; margin: 0; }
+    .faq { width: 400px; background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+    .item { border-bottom: 1px solid #eee; }
+    .question { padding: 15px; background: #f1f2f6; cursor: pointer; display: flex; justify-content: space-between; }
+    .answer { padding: 0 15px; max-height: 0; overflow: hidden; transition: 0.3s; }
+    .item.active .answer { padding: 15px; max-height: 100px; }
+  </style>
+</head>
+<body>
+  <div class="faq">
+    <div class="item" onclick="this.classList.toggle('active')">
+      <div class="question">What is HTML? <span>+</span></div>
+      <div class="answer">HyperText Markup Language is the standard language for creating web pages.</div>
+    </div>
+    <div class="item" onclick="this.classList.toggle('active')">
+      <div class="question">Why use CSS? <span>+</span></div>
+      <div class="answer">Cascading Style Sheets describe how HTML elements are displayed.</div>
+    </div>
+    <div class="item" onclick="this.classList.toggle('active')">
+      <div class="question">What is JavaScript? <span>+</span></div>
+      <div class="answer">A programming language that enables interactive web pages.</div>
+    </div>
+  </div>
+</body>
+</html>
